@@ -15,9 +15,9 @@ function MainPage()  {
     };
 
     return (
-        <div id="wellcome" className="res-col">
-            <Row className="justify-content-md-center">
-                <Col sm={4} className="p-0">
+        <div id="wellcome">
+            <div className="justify-content-md-center">
+                <div className="p-0">
                 <Carousel controls={false} indicators={false}>
                     <Carousel.Item interval={5000}>
                         <img
@@ -41,8 +41,8 @@ function MainPage()  {
                             />
                     </Carousel.Item>
                 </Carousel>
-                </Col>
-                <Col sm={8} className="p-0">
+                </div>
+                <div className="p-0">
                     <div className="p-2">
                         <Card className="bg-dark text-white" style={cardStyle}>
                             <Card.Body>
@@ -64,8 +64,8 @@ function MainPage()  {
                         </Card>
                     </div>
                     
-                </Col>
-            </Row>
+                </div>
+            </div>
         
         </div>
         
