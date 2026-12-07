@@ -41,7 +41,7 @@ function MainPage()  {
                 </Carousel>
                 </Col>
                 <Col sm={8} className="p-0">
-                    <div className="p-5">
+                    <div className="p-2">
                         <Card className="bg-dark text-white" style={cardStyle}>
                             <Card.Body>
                                 <Card.Title>Wellcome to MovieFinder</Card.Title>
