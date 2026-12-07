@@ -14,10 +14,10 @@ function MainPage()  {
     };
 
     return (
-        <Container id="wellcome" className="res-col">
+        <div id="wellcome" className="res-col">
             <Row>
                 <Col sm={4}>
-                <Carousel>
+                <Carousel controls={false}>
                     <Carousel.Item interval={3000}>
                         <img
                             className="d-block"
@@ -54,17 +54,16 @@ function MainPage()  {
                         <Card.Body>
                         <Card.Title>Read this before use!</Card.Title>
                         <Card.Text>
-                            As you browsing  app, you will notice that some results may display shortages such as images and information. 
-                            In addition, some title posters can not be retrieved from server. 
-                            API is still under development and thus it is possible to encounter such issues. 
-                             <b>Have fun using the app!</b>       
+                            As you browsing the app, you may notice that some results display shortages such as images and information. 
+                            In addition, some title posters can not be retrieved from the server. 
+                            API is still under development and thus it is possible to encounter such issues. <b>Have fun using the app!</b>     
                         </Card.Text>
                         </Card.Body>
                     </Card>
                 </Col>
             </Row>
         
-        </Container>
+        </div>
         
         );
 }

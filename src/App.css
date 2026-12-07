@@ -12,6 +12,11 @@ body {
   width: 100%;
 }
 
+#wellcome {
+    width: 100%;
+    max-width: 1000px;
+}
+
 #wellcome img {
   width: 100%;
   max-width: 300px;
