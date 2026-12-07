@@ -1,45 +1,16 @@
-import Carousel from 'react-bootstrap/Carousel';
 import Card from 'react-bootstrap/Card';
-import movie from './images/godfather.jpg';
-import serie from './images/brakingbad.jpeg';
-import game from './images/gta.png';
 
 function MainPage()  {
 
     const cardStyle = {
         marginTop: "1rem",
         width: "100%",
-        maxWidth: "38rem"
+        maxWidth: "1000px"
     };
 
     return (
         <div id="wellcome">
-            <div className="justify-content-md-center">
-                <div className="p-0">
-                <Carousel controls={false} indicators={false}>
-                    <Carousel.Item interval={5000}>
-                        <img
-                            className="d-block"
-                            src={movie}
-                            alt="movie"
-                            />
-                    </Carousel.Item>
-                    <Carousel.Item interval={5000}>
-                        <img
-                            className="d-block"
-                            src={serie}
-                            alt="serie"
-                            />
-                    </Carousel.Item>
-                    <Carousel.Item  interval={5000}>
-                        <img
-                            className="d-block"
-                            src={game}
-                            alt="game"
-                            />
-                    </Carousel.Item>
-                </Carousel>
-                </div>
+            <div>
                 <div className="p-0">
                     <div className="p-2">
                         <Card className="bg-dark text-white" style={cardStyle}>
@@ -61,10 +32,8 @@ function MainPage()  {
                             </Card.Body>
                         </Card>
                     </div>
-                    
                 </div>
             </div>
-        
         </div>
         
         );
