@@ -9,7 +9,9 @@ import game from './images/gta.png';
 function MainPage()  {
 
     const cardStyle = {
-        marginTop: "1rem"
+        marginTop: "1rem",
+        width: "100%",
+        maxWidth: "38rem"
     };
 
     return (
