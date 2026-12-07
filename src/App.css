@@ -260,3 +260,10 @@ body {
         flex-direction: column;
     }
 }
+
+@media (max-width: 425px) {
+    .card-body {
+        font-size: 14px;
+    }
+}
+
