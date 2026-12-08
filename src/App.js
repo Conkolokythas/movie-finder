@@ -116,11 +116,8 @@ function App() {
             <div>
               <Navbar data-bs-theme="dark" className="bg-body-tertiary">
                 <Container>
-                  <Navbar.Brand>{navHeader}</Navbar.Brand>
+                  <Navbar.Brand>{navHeader} : {currentType}</Navbar.Brand>
                   <Navbar.Toggle />
-                  <Navbar.Text>
-                    <span>{currentType}</span> 
-                  </Navbar.Text>
                   <Navbar.Collapse>
                     <Navbar.Text>
                       <span onClick={() => searchByType('movie')}>Movies</span> <span className='dot' style={{ backgroundColor: "#d8af18" }}></span>
