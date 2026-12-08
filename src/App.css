@@ -3,8 +3,8 @@
 
 body {
     min-height: 100vh;
-    background: #191E22;
-    background: linear-gradient(1deg, rgba(25, 30, 34, 1) 0%, rgba(30, 54, 77, 1) 24%, rgba(35, 95, 148, 1) 49%, rgba(21, 68, 105, 1) 62%, rgba(76, 92, 108, 1) 100%);
+    background: #000000;
+    background: linear-gradient(1deg, rgba(0, 0, 0, 1) 0%, rgba(25, 30, 34, 1) 7%, rgba(30, 54, 77, 1) 24%, rgba(35, 95, 148, 1) 49%, rgba(21, 68, 105, 1) 62%, rgba(76, 92, 108, 1) 100%);
     color: #ffffff;
 }
 
