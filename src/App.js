@@ -141,7 +141,7 @@ function App() {
                     <div className='pag-tab'>  
                       <div className='pagination'>
                         <div>
-                          <span>Total titles found{ totalResults }</span>
+                          <span>Total titles found { totalResults }</span>
                         </div>
                         <div className='p-controls'>
                           <button onClick={() => pagination(1)}>{'<<'}</button>
