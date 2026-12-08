@@ -149,7 +149,9 @@ body {
 .pagination {
   display: flex;
   flex-wrap: wrap;
-  justify-content: space-between;
+  justify-content: flex-start;
+  align-items: center;
+  padding: 0 1em 0 1em;
 }
 
 .p-controls button {
@@ -166,7 +168,7 @@ body {
   justify-content: center;
   letter-spacing: -.8px;
   line-height: 24px;
-  min-width: 140px;
+  min-width: 40px;
   outline: 0;
   padding: 0.5em;
   text-align: center;
@@ -177,8 +179,9 @@ body {
   touch-action: manipulation;
 }
 
-.p-controls input {
+.p-controls input[type=number] {
   background-color: #171e29;
+  border: 1px solid #4c5c6c;
   color: #fff;
   width: 3rem;
   padding: 0.5em;
@@ -337,6 +340,11 @@ body {
     }
     .card-body {
         font-size: 14px;
+    }
+
+    .pagination {
+      flex-direction: column;
+      align-items: center;
     }
 }
 
