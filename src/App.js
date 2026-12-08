@@ -162,7 +162,9 @@ function App() {
                             (<button onClick={() => pagination(currentPage + 1)}>{'>'}</button>)
                           }
                           <button onClick={() => pagination(Math.ceil(totalResults/10))}>{'>>'}</button>
-                          <span> from { Math.ceil(totalResults/10) }</span>
+                        </div>
+                        <div>
+                          <span> from { Math.ceil(totalResults/10) } pages</span>
                         </div>                  
                       </div> 
                     </div>
