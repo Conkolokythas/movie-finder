@@ -163,8 +163,8 @@ body {
   cursor: pointer;
   display: inline-flex;
   fill: #000;
-  font-family: Inter,sans-serif;
   font-size: inherit;
+  font-weight: bold;
   justify-content: center;
   letter-spacing: -.8px;
   line-height: 24px;
