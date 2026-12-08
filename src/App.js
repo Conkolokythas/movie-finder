@@ -38,7 +38,7 @@ function App() {
       }
   }
 
-  const request = (x) => x.url + '?s=' + x.query + '&type=' + x.type + '&page=' + x.page;
+  const request = (comp) => comp.url + '?s=' + comp.query + '&type=' + comp.type + '&page=' + comp.page;
   
    const searchMovies = async (term) => {
       route.query = term;
@@ -88,29 +88,28 @@ function App() {
     }
 
   return (
-  <div className="App">
+<div className="App">
 
   <Row>
     <Col>
       <div className="header">
         <div className="header-body">
-              <form onSubmit={handleSubmit}>
-                <div className="search-field">
-                  <input type="text" name="query" autocomplete="off"/>
-                </div>
-                <div className="submit">
-                  <button type="submit">Search</button>
-                </div>
-              </form>
-            
+          <form onSubmit={handleSubmit}>
+            <div className="search-field">
+              <input type="text" name="query" autocomplete="off"/>
+            </div>
+            <div className="submit">
+              <button type="submit">Search</button>
+            </div>
+          </form>
        </div>
       </div>
     </Col>
-   </Row>
+  </Row>
 
 
-   <Row>
-      <Col>
+  <Row>
+    <Col>
         {
            requestSend  ? (
             
@@ -122,16 +121,16 @@ function App() {
                   <Navbar.Text>
                     <span>{currentType}</span> 
                   </Navbar.Text>
-                  <Navbar.Collapse className="justify-content-end">
-                  <Navbar.Text>
-                    <span onClick={() => searchByType('movie')}>Movies</span> <span className='dot' style={{ backgroundColor: "#d8af18" }}></span>
-                  </Navbar.Text>
-                  <Navbar.Text>
-                    <span onClick={() => searchByType('series')}>Series</span> <span className='dot' style={{ backgroundColor: "#1852d8" }}></span>
-                  </Navbar.Text>
-                  <Navbar.Text>
-                    <span onClick={() => searchByType('game')}>Games</span> <span className='dot' style={{ backgroundColor: "#8a2be2" }}></span>
-                  </Navbar.Text>
+                  <Navbar.Collapse>
+                    <Navbar.Text>
+                      <span onClick={() => searchByType('movie')}>Movies</span> <span className='dot' style={{ backgroundColor: "#d8af18" }}></span>
+                    </Navbar.Text>
+                    <Navbar.Text>
+                      <span onClick={() => searchByType('series')}>Series</span> <span className='dot' style={{ backgroundColor: "#1852d8" }}></span>
+                    </Navbar.Text>
+                    <Navbar.Text>
+                      <span onClick={() => searchByType('game')}>Games</span> <span className='dot' style={{ backgroundColor: "#8a2be2" }}></span>
+                    </Navbar.Text>
                   </Navbar.Collapse>
                 </Container>
               </Navbar>
@@ -143,24 +142,28 @@ function App() {
                       {movies.map((movie) => ( <Card movie={movie} />))}
                     </div>
                     <div className='pag-tab'>  
-                      <div className='pagination'>                  
-                        <span>Total titles found{ totalResults }</span>
-                        <button onClick={() => pagination(1)}>{'<<'}</button>
-                        {
-                          currentPage === 1 ?
-                          (<button disabled>{'<'}</button>) 
-                          : 
-                          (<button onClick={() => pagination(currentPage - 1)}>{'<'}</button>)
-                        }
-                        <input type="number" placeholder="..." min="1" max={ Math.ceil(totalResults/10) } value={currentPage} onChange={(e) => { pagination(e.target.valueAsNumber) }}/>
-                        {
-                          currentPage === Math.ceil(totalResults/10) ?
-                          (<button disabled>{'>'}</button>) 
-                          : 
-                          (<button onClick={() => pagination(currentPage + 1)}>{'>'}</button>)
-                        }
-                        <button onClick={() => pagination(Math.ceil(totalResults/10))}>{'>>'}</button>
-                        <span>{ Math.ceil(totalResults/10) }</span>
+                      <div className='pagination'>
+                        <div>
+                          <span>Total titles found{ totalResults }</span>
+                        </div>
+                        <div className='p-controls'>
+                          <button onClick={() => pagination(1)}>{'<<'}</button>
+                          {
+                            currentPage === 1 ?
+                            (<button disabled>{'<'}</button>) 
+                            : 
+                            (<button onClick={() => pagination(currentPage - 1)}>{'<'}</button>)
+                          }
+                          <input type="number" placeholder="..." min="1" max={ Math.ceil(totalResults/10) } value={currentPage} onChange={(e) => { pagination(e.target.valueAsNumber) }}/>
+                          {
+                            currentPage === Math.ceil(totalResults/10) ?
+                            (<button disabled>{'>'}</button>) 
+                            : 
+                            (<button onClick={() => pagination(currentPage + 1)}>{'>'}</button>)
+                          }
+                          <button onClick={() => pagination(Math.ceil(totalResults/10))}>{'>>'}</button>
+                          <span> from { Math.ceil(totalResults/10) }</span>
+                        </div>                  
                       </div> 
                     </div>
                   </div>  
@@ -168,20 +171,13 @@ function App() {
                 : 
                 ('')
               }
-              
-              
-            </div>
-            
-          ) 
+            </div> )
           : 
-          (  
-          <MainPage/>
-          )
+          ( <MainPage/> )
         }
-        
-      </Col>
-    </Row>
-  </div> );
+    </Col>
+  </Row>
+</div> );
 }//App
 
 export default App;

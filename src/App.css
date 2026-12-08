@@ -141,6 +141,54 @@ body {
   display: inline-block;
 }
 
+.pag-tab {
+  padding: 0.5rem 0 0.5rem 0;
+  background-color: #2b3035;
+}
+
+.pagination {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+.p-controls button {
+  align-items: center;
+  background-color: inherit;
+  border: 1px solid #4c5c6c;
+  box-sizing: border-box;
+  color: #fff;
+  cursor: pointer;
+  display: inline-flex;
+  fill: #000;
+  font-family: Inter,sans-serif;
+  font-size: inherit;
+  width: 1rem;
+  height: 48px;
+  justify-content: center;
+  letter-spacing: -.8px;
+  line-height: 24px;
+  min-width: 140px;
+  outline: 0;
+  padding: 0 0.5em;
+  text-align: center;
+  text-decoration: none;
+  transition: all .3s;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+}
+
+.p-controls button:focus {
+  color: #171e29;
+}
+
+.p-controls button:hover {
+  border-color: #759ac1;
+  color: #759ac1;
+  fill: #759ac1;
+}
+
 .my-card {
     position: relative;
     width: 200px;
@@ -265,6 +313,10 @@ body {
 }
 
 @media (max-width: 425px) {
+
+    .App {
+      font-size: 14px;
+    }
     .card-body {
         font-size: 14px;
     }
